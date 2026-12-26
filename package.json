@@ -1,7 +1,7 @@
 {
   "name": "@dephub/assert",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "A tiny, type-safe assertion library with structured errors for TypeScript/JavaScript.",
   "types": "dist/index.d.ts",
   "main": "dist/index.js",
@@ -17,8 +17,7 @@
     "clean": "rm -rf dist",
     "prepack": "pnpm check && pnpm build",
     "pack": "pnpm pack",
-    "build": "vite build",
-    "dev": "vite build -w --mode development"
+    "build": "tsb build --tsconfig tsconfig.build.json"
   },
   "keywords": [
     "assert",
@@ -50,15 +49,12 @@
     "access": "public"
   },
   "devDependencies": {
-    "@dephub/eslint-ts": "^1.0.5",
-    "@dephub/glob": "^1.0.3",
-    "@dephub/path": "^2.0.1",
-    "@types/node": "^26.6.8",
-    "eslint": "^10.15.0",
-    "prettier": "^3.10.1",
-    "typescript": "6.0.3",
-    "vite": "^8.3.8",
-    "vite-plugin-dts": "^5.1.2"
+    "@dephub/eslint-ts": "^1.1.0",
+    "@dephub/tsb": "^1.0.2",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "typescript": "6.0.3"
   },
   "imports": {
     "#/*": "./src/*"
