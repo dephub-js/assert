@@ -1,7 +1,7 @@
 {
   "name": "@dephub/assert",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "A tiny, type-safe assertion library with structured errors for TypeScript/JavaScript.",
   "types": "dist/index.d.ts",
   "main": "dist/index.js",
@@ -49,8 +49,8 @@
     "access": "public"
   },
   "devDependencies": {
-    "@dephub/eslint-ts": "^1.1.0",
-    "@dephub/tsb": "^1.0.2",
+    "@dephub/eslint-ts": "^1.1.1",
+    "@dephub/tsb": "^1.0.4",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "prettier": "^3.10.3",
